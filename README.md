@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # 📊 HR Analytics | Employee Attrition
 
@@ -11,9 +11,9 @@
   <img src="https://img.shields.io/badge/DAX-Measures-7B61A8?style=for-the-badge" alt="DAX">
 </p>
 
-**📌 Portfolio Project**   |   **📍 HR Analytics**   |   **📈 4 Interactive Report Pages**
+**📌 Portfolio Project** &nbsp; | &nbsp; **📍 HR Analytics** &nbsp; | &nbsp; **📈 4 Interactive Report Pages**
 
-\</div>
+</div>
 
 ---
 
@@ -21,16 +21,15 @@
 
 > Explore the four-page Power BI report covering HR overview, employee demographics, salary and job analysis, and attrition factors.
 
-|      01 · HR Overview      | 02 · Employee Demographics |
-| :------------------------: | :------------------------: |
-|                            |                            |
-| 03 · Salary & Job Analysis |   04 · Attrition Factors   |
-|                            |                            |
+| 01 · HR Overview | 02 · Employee Demographics |
+|:---:|:---:|
+| ![HR Overview](assets/dashboard-screenshots/page-1.jpg) | ![Employee Demographics](assets/dashboard-screenshots/page-2.jpg) |
+| 03 · Salary & Job Analysis | 04 · Attrition Factors |
+| ![Salary and Job Analysis](assets/dashboard-screenshots/page-3.jpg) | ![Attrition Factors](assets/dashboard-screenshots/page-4.jpg) |
 
-📄 [**View the complete 4-page dashboard PDF**](assets/HR_Analytics_Project.pdf)
-📑 [**Read the Complete Project Report (PDF)**](reports/HR_Analytics_Project_Report.pdf)
-💻 [**Open the Power BI file**](powerbi/HR_Analytics_Project.pbix)
-🗂️ [**Explore the dataset**](data/HR_Analytics_Employee_Attrition_Dataset.csv)
+📄 **[View the complete 4-page dashboard PDF](assets/HR_Analytics_Project.pdf)**  
+💻 **[Open the Power BI file](powerbi/HR_Analytics_Project.pbix)**  
+🗂️ **[Explore the dataset](data/HR_Analytics_Employee_Attrition_Dataset.csv)**
 
 ---
 
@@ -52,6 +51,7 @@ The complete project report provides a detailed explanation of the HR Analytics 
 
 ---
 
+
 ## 🎯 Business Problem
 
 Employee attrition can affect workforce stability, hiring costs, team continuity, and organizational knowledge. This project uses an employee-level dataset to explore:
@@ -65,17 +65,17 @@ The goal is to turn the dataset into an interactive report that supports clear, 
 
 ## 📌 Key Metrics
 
-| KPI                       | Dataset result |
-| ------------------------- | -------------: |
-| 👥 Total employees        |      **2,000** |
-| 🚪 Attrition count        |        **383** |
-| 🟢 Active employees       |      **1,617** |
-| 📉 Attrition rate         |     **19.15%** |
-| 🔁 Retention rate         |     **80.85%** |
-| 💰 Average monthly salary |    **₹65,682** |
-| 🗓️ Average tenure        | **3.49 years** |
+| KPI | Dataset result |
+|---|---:|
+| 👥 Total employees | **2,000** |
+| 🚪 Attrition count | **383** |
+| 🟢 Active employees | **1,617** |
+| 📉 Attrition rate | **19.15%** |
+| 🔁 Retention rate | **80.85%** |
+| 💰 Average monthly salary | **₹65,682** |
+| 🗓️ Average tenure | **3.49 years** |
 
-\<sub>Values above are calculated from the full CSV with no slicers applied. They may change when report filters are selected.\</sub>
+<sub>Values above are calculated from the full CSV with no slicers applied. They may change when report filters are selected.</sub>
 
 ## 🔎 Key Findings
 
@@ -91,31 +91,27 @@ The following are descriptive findings calculated from the included CSV:
 ## 🧭 Dashboard Walkthrough
 
 ### 1️⃣ HR Overview
-
 A high-level view of employee headcount, attrition, active employees, attrition rate, average salary, department-level attrition, workforce distribution, age groups, and tenure patterns.
 
 ### 2️⃣ Employee Demographics
-
 Explores the employee mix by gender, age group, marital status, and department, with a comparison of employee counts and attrition across gender categories.
 
 ### 3️⃣ Salary & Job Analysis
-
 Examines salary distribution, average salary by department, job roles with the highest attrition counts, salary by attrition status, and attrition across salary bands.
 
 ### 4️⃣ Attrition Factors Analysis
-
 Compares attrition across education, tenure, work-life balance, job satisfaction, overtime, and environment satisfaction.
 
 ## 🛠️ Tools & Skills
 
-| Tool / Concept         | How it is used                                                        |
-| ---------------------- | --------------------------------------------------------------------- |
-| **Power BI Desktop**   | Report design, visuals, slicers, and interactions                     |
-| **Power Query**        | Data import, inspection, and preparation                              |
-| **DAX**                | Measures, calculated columns, KPI calculations                        |
+| Tool / Concept | How it is used |
+|---|---|
+| **Power BI Desktop** | Report design, visuals, slicers, and interactions |
+| **Power Query** | Data import, inspection, and preparation |
+| **DAX** | Measures, calculated columns, KPI calculations |
 | **Data visualization** | KPI cards, bar charts, column charts, donut charts, 100% stacked bars |
-| **Data analysis**      | Group comparisons, distributions, and descriptive insights            |
-| **GitHub**             | Versioned project presentation and documentation                      |
+| **Data analysis** | Group comparisons, distributions, and descriptive insights |
+| **GitHub** | Versioned project presentation and documentation |
 
 ## 🗃️ Repository Structure
 
@@ -128,10 +124,10 @@ HR-Employee-Attrition-Analytics/
 ├── assets/
 │   ├── HR_Analytics_Project.pdf
 │   └── dashboard-screenshots/
-│       ├── page-1.png
-│       ├── page-2.png
-│       ├── page-3.png
-│       └── page-4.png
+│       ├── page-1.jpg
+│       ├── page-2.jpg
+│       ├── page-3.jpg
+│       └── page-4.jpg
 │
 ├── reports/
 │   └── HR_Analytics_Project_Report.pdf
@@ -174,16 +170,16 @@ HR-Employee-Attrition-Analytics/
 
 ## 👨‍💻 Author
 
-**Bhati Hartik Manoj**
-B.Tech Computer Science & Engineering (Cyber Security)
+**Bhati Hartik Manoj**  
+B.Tech Computer Science & Engineering (Cyber Security)  
 Interested in Data Analytics, Business Intelligence, and data-driven problem solving.
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ⭐ If you find this project useful, consider giving the repository a star.
 
 **Built with Power BI · DAX · Power Query · GitHub**
 
-\</div>
+</div>
