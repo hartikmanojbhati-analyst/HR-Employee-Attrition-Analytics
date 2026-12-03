@@ -4,7 +4,12 @@
 
 ### An interactive Power BI project exploring workforce composition, employee exits, salary patterns, and factors associated with attrition.
 
-\<p>   \<img src="[https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=111111)" alt="Power BI">   \<img src="[https://img.shields.io/badge/Excel-Data%20Analysis-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-Data%20Analysis-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" alt="Excel">   \<img src="[https://img.shields.io/badge/CSV-Dataset-4B8BBE?style=for-the-badge&logo=files&logoColor=white](https://img.shields.io/badge/CSV-Dataset-4B8BBE?style=for-the-badge\&logo=files\&logoColor=white)" alt="CSV">   \<img src="[https://img.shields.io/badge/DAX-Measures-7B61A8?style=for-the-badge](https://img.shields.io/badge/DAX-Measures-7B61A8?style=for-the-badge)" alt="DAX"> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI">
+  <img src="https://img.shields.io/badge/Excel-Data%20Analysis-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
+  <img src="https://img.shields.io/badge/CSV-Dataset-4B8BBE?style=for-the-badge&logo=files&logoColor=white" alt="CSV">
+  <img src="https://img.shields.io/badge/DAX-Measures-7B61A8?style=for-the-badge" alt="DAX">
+</p>
 
 **📌 Portfolio Project**   |   **📍 HR Analytics**   |   **📈 4 Interactive Report Pages**
 
