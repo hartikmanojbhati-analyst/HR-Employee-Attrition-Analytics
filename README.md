@@ -1,19 +1,14 @@
-<div align="center">
+&#x20;\<div align="center">
 
 # 📊 HR Analytics | Employee Attrition
 
 ### An interactive Power BI project exploring workforce composition, employee exits, salary patterns, and factors associated with attrition.
 
-<p>
-  <img src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI">
-  <img src="https://img.shields.io/badge/Excel-Data%20Analysis-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
-  <img src="https://img.shields.io/badge/CSV-Dataset-4B8BBE?style=for-the-badge&logo=files&logoColor=white" alt="CSV">
-  <img src="https://img.shields.io/badge/DAX-Measures-7B61A8?style=for-the-badge" alt="DAX">
-</p>
+\<p>   \<img src="[https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=111111)" alt="Power BI">   \<img src="[https://img.shields.io/badge/Excel-Data%20Analysis-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-Data%20Analysis-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" alt="Excel">   \<img src="[https://img.shields.io/badge/CSV-Dataset-4B8BBE?style=for-the-badge&logo=files&logoColor=white](https://img.shields.io/badge/CSV-Dataset-4B8BBE?style=for-the-badge\&logo=files\&logoColor=white)" alt="CSV">   \<img src="[https://img.shields.io/badge/DAX-Measures-7B61A8?style=for-the-badge](https://img.shields.io/badge/DAX-Measures-7B61A8?style=for-the-badge)" alt="DAX"> \</p>
 
-**📌 Portfolio Project** &nbsp; | &nbsp; **📍 HR Analytics** &nbsp; | &nbsp; **📈 4 Interactive Report Pages**
+**📌 Portfolio Project**   |   **📍 HR Analytics**   |   **📈 4 Interactive Report Pages**
 
-</div>
+\</div>
 
 ---
 
@@ -21,15 +16,34 @@
 
 > Explore the four-page Power BI report covering HR overview, employee demographics, salary and job analysis, and attrition factors.
 
-| 01 · HR Overview | 02 · Employee Demographics |
-|:---:|:---:|
-| ![HR Overview](assets/dashboard-screenshots/page-1.jpg) | ![Employee Demographics](assets/dashboard-screenshots/page-2.jpg) |
-| 03 · Salary & Job Analysis | 04 · Attrition Factors |
-| ![Salary and Job Analysis](assets/dashboard-screenshots/page-3.jpg) | ![Attrition Factors](assets/dashboard-screenshots/page-4.jpg) |
+|      01 · HR Overview      | 02 · Employee Demographics |
+| :------------------------: | :------------------------: |
+|                            |                            |
+| 03 · Salary & Job Analysis |   04 · Attrition Factors   |
+|                            |                            |
 
-📄 **[View the complete 4-page dashboard PDF](assets/HR_Analytics_Project.pdf)**  
-💻 **[Open the Power BI file](powerbi/HR_Analytics_Project.pbix)**  
-🗂️ **[Explore the dataset](data/HR_Analytics_Employee_Attrition_Dataset.csv)**
+📄 [**View the complete 4-page dashboard PDF**](assets/HR_Analytics_Project.pdf)
+📑 [**Read the Complete Project Report (PDF)**](reports/HR_Analytics_Project_Report.pdf)
+💻 [**Open the Power BI file**](powerbi/HR_Analytics_Project.pbix)
+🗂️ [**Explore the dataset**](data/HR_Analytics_Employee_Attrition_Dataset.csv)
+
+---
+
+## 📑 Project Report
+
+The complete project report provides a detailed explanation of the HR Analytics project, including the dashboard analysis, key findings, business insights, recommendations, and conclusion.
+
+**What's covered in the report?**
+
+- Project overview and objectives.
+- Workforce and employee attrition analysis.
+- Employee demographics and salary analysis.
+- Attrition patterns and contributing-factor comparisons.
+- Key findings and business insights.
+- Recommendations for HR stakeholders.
+- Conclusion and suggested next steps.
+
+📥 [**Click here to view the full HR Analytics Project Report**](reports/HR_Analytics_Project_Report.pdf)
 
 ---
 
@@ -46,17 +60,17 @@ The goal is to turn the dataset into an interactive report that supports clear, 
 
 ## 📌 Key Metrics
 
-| KPI | Dataset result |
-|---|---:|
-| 👥 Total employees | **2,000** |
-| 🚪 Attrition count | **383** |
-| 🟢 Active employees | **1,617** |
-| 📉 Attrition rate | **19.15%** |
-| 🔁 Retention rate | **80.85%** |
-| 💰 Average monthly salary | **₹65,682** |
-| 🗓️ Average tenure | **3.49 years** |
+| KPI                       | Dataset result |
+| ------------------------- | -------------: |
+| 👥 Total employees        |      **2,000** |
+| 🚪 Attrition count        |        **383** |
+| 🟢 Active employees       |      **1,617** |
+| 📉 Attrition rate         |     **19.15%** |
+| 🔁 Retention rate         |     **80.85%** |
+| 💰 Average monthly salary |    **₹65,682** |
+| 🗓️ Average tenure        | **3.49 years** |
 
-<sub>Values above are calculated from the full CSV with no slicers applied. They may change when report filters are selected.</sub>
+\<sub>Values above are calculated from the full CSV with no slicers applied. They may change when report filters are selected.\</sub>
 
 ## 🔎 Key Findings
 
@@ -72,27 +86,31 @@ The following are descriptive findings calculated from the included CSV:
 ## 🧭 Dashboard Walkthrough
 
 ### 1️⃣ HR Overview
+
 A high-level view of employee headcount, attrition, active employees, attrition rate, average salary, department-level attrition, workforce distribution, age groups, and tenure patterns.
 
 ### 2️⃣ Employee Demographics
+
 Explores the employee mix by gender, age group, marital status, and department, with a comparison of employee counts and attrition across gender categories.
 
 ### 3️⃣ Salary & Job Analysis
+
 Examines salary distribution, average salary by department, job roles with the highest attrition counts, salary by attrition status, and attrition across salary bands.
 
 ### 4️⃣ Attrition Factors Analysis
+
 Compares attrition across education, tenure, work-life balance, job satisfaction, overtime, and environment satisfaction.
 
 ## 🛠️ Tools & Skills
 
-| Tool / Concept | How it is used |
-|---|---|
-| **Power BI Desktop** | Report design, visuals, slicers, and interactions |
-| **Power Query** | Data import, inspection, and preparation |
-| **DAX** | Measures, calculated columns, KPI calculations |
+| Tool / Concept         | How it is used                                                        |
+| ---------------------- | --------------------------------------------------------------------- |
+| **Power BI Desktop**   | Report design, visuals, slicers, and interactions                     |
+| **Power Query**        | Data import, inspection, and preparation                              |
+| **DAX**                | Measures, calculated columns, KPI calculations                        |
 | **Data visualization** | KPI cards, bar charts, column charts, donut charts, 100% stacked bars |
-| **Data analysis** | Group comparisons, distributions, and descriptive insights |
-| **GitHub** | Versioned project presentation and documentation |
+| **Data analysis**      | Group comparisons, distributions, and descriptive insights            |
+| **GitHub**             | Versioned project presentation and documentation                      |
 
 ## 🗃️ Repository Structure
 
@@ -109,6 +127,9 @@ HR-Employee-Attrition-Analytics/
 │       ├── page-2.png
 │       ├── page-3.png
 │       └── page-4.png
+│
+├── reports/
+│   └── HR_Analytics_Project_Report.pdf
 │
 ├── data/
 │   └── HR_Analytics_Employee_Attrition_Dataset.csv
@@ -148,16 +169,16 @@ HR-Employee-Attrition-Analytics/
 
 ## 👨‍💻 Author
 
-**Hartik Manoj Bhati**  
-B.Tech Computer Science & Engineering (Cyber Security)  
+**Bhati Hartik Manoj**
+B.Tech Computer Science & Engineering (Cyber Security)
 Interested in Data Analytics, Business Intelligence, and data-driven problem solving.
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### ⭐ If you find this project useful, consider giving the repository a star.
 
 **Built with Power BI · DAX · Power Query · GitHub**
 
-</div>
+\</div>
